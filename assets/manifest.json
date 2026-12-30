@@ -10,98 +10,129 @@
       "usage": "临荒边带 · 场景底图",
       "path": "assets/scenes/zone0.webp",
       "bytes": 118342,
-      "sha256": "395dd4cbcaa4a4b7bbde42e91c4082d666e378b093f5b661c75ffc1b079200e8"
+      "sha256": "395dd4cbcaa4a4b7bbde42e91c4082d666e378b093f5b661c75ffc1b079200e8",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone0.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone0.webp"
     },
     {
       "index": 1,
       "usage": "八荒圣境 · 场景底图",
       "path": "assets/scenes/zone1.webp",
       "bytes": 134190,
-      "sha256": "b36ffb5e041aa80c45d4715d446e58e305fba50c5f86fed298b962421d13e4ff"
+      "sha256": "b36ffb5e041aa80c45d4715d446e58e305fba50c5f86fed298b962421d13e4ff",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone1.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone1.webp"
     },
     {
       "index": 2,
       "usage": "极北寒荒 · 场景底图",
       "path": "assets/scenes/zone2.webp",
       "bytes": 96646,
-      "sha256": "c6e0da86f2437d5fe5407ebfd28350344b691867ecc2dde2a6fb2113f689af5e"
+      "sha256": "c6e0da86f2437d5fe5407ebfd28350344b691867ecc2dde2a6fb2113f689af5e",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone2.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone2.webp"
     },
     {
       "index": 3,
       "usage": "十患魔荒 · 场景底图",
       "path": "assets/scenes/zone3.webp",
       "bytes": 119988,
-      "sha256": "c03eccf4ac797e701236787348a63690d20971816fa15051cfcd3228aad99ff6"
+      "sha256": "c03eccf4ac797e701236787348a63690d20971816fa15051cfcd3228aad99ff6",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone3.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone3.webp"
     },
     {
       "index": 4,
       "usage": "莽林荒海 · 场景底图",
       "path": "assets/scenes/zone4.webp",
       "bytes": 177700,
-      "sha256": "8e7f9303f0641a6157c86a02687a8765b378f9762a5e6c041be1f265c3f4f01a"
+      "sha256": "8e7f9303f0641a6157c86a02687a8765b378f9762a5e6c041be1f265c3f4f01a",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone4.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone4.webp"
     },
     {
       "index": 5,
       "usage": "碎星古荒 · 场景底图",
       "path": "assets/scenes/zone5.webp",
       "bytes": 129272,
-      "sha256": "525c2e097010b0c37a24336fcd46f3dad878c2ea08465483e41045832f59869d"
+      "sha256": "525c2e097010b0c37a24336fcd46f3dad878c2ea08465483e41045832f59869d",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone5.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/zone5.webp"
     },
     {
       "index": 6,
       "usage": "法门与取血 · 玉册底图",
       "path": "assets/scenes/codex.webp",
       "bytes": 93860,
-      "sha256": "65868cbde55ea4ed62252575247425f6a0656e8c4771fa3fa92e5eda7223d024"
+      "sha256": "65868cbde55ea4ed62252575247425f6a0656e8c4771fa3fa92e5eda7223d024",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/codex.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/codex.webp"
     },
     {
       "index": 7,
       "usage": "另择真灵 · 异血底图",
       "path": "assets/scenes/other.webp",
       "bytes": 100012,
-      "sha256": "675665bda12cc11ba25bf3a3af5ccf3c00d51f10289efa711d056daceb01c740"
+      "sha256": "675665bda12cc11ba25bf3a3af5ccf3c00d51f10289efa711d056daceb01c740",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/other.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/other.webp"
     },
     {
       "index": 8,
       "usage": "融合神通 · 底图",
       "path": "assets/scenes/combine.webp",
       "bytes": 94272,
-      "sha256": "1e4415f094c5118e61c2087734dc16101661896aba3103fca382e3aac0e1898f"
+      "sha256": "1e4415f094c5118e61c2087734dc16101661896aba3103fca382e3aac0e1898f",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/combine.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/combine.webp"
     },
     {
       "index": 9,
       "usage": "惊蛰十二变 · 底图",
       "path": "assets/scenes/temple.webp",
       "bytes": 231592,
-      "sha256": "3f4ac2540685501ba2cfa95329f081d25100efa359e40fdfff9656aaba817d45"
+      "sha256": "3f4ac2540685501ba2cfa95329f081d25100efa359e40fdfff9656aaba817d45",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/temple.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/temple.webp"
     },
     {
       "index": 10,
       "usage": "变量更新 · 底图",
       "path": "assets/scenes/sync.webp",
       "bytes": 76426,
-      "sha256": "2a01d96498d77e369cf3ba4f5539192deaef186fdcbdcefa0b46f01e64ebc8a4"
+      "sha256": "2a01d96498d77e369cf3ba4f5539192deaef186fdcbdcefa0b46f01e64ebc8a4",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/sync.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/sync.webp"
     },
     {
       "index": 11,
       "usage": "天鉴设置 · 底图",
       "path": "assets/scenes/config.webp",
       "bytes": 117472,
-      "sha256": "5a68ff553b70c355c9cd02a72beac726697a884e5988f84ccf5496096b09657f"
+      "sha256": "5a68ff553b70c355c9cd02a72beac726697a884e5988f84ccf5496096b09657f",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/config.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/scenes/config.webp"
     },
     {
       "index": 12,
       "usage": "蛮荒界域写实舆图主图",
       "path": "assets/map/map.webp",
       "bytes": 761316,
-      "sha256": "a59f35bb3262c810e1259210e2e210ce34f285deccb7656df3eb7fa578fc1344"
+      "sha256": "a59f35bb3262c810e1259210e2e210ce34f285deccb7656df3eb7fa578fc1344",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/map/map.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/map/map.webp"
     },
     {
       "index": 13,
       "usage": "十二真灵图集（原版头像精灵图）",
       "path": "assets/spirits/spirits.webp",
       "bytes": 627796,
-      "sha256": "c55bc993abee9c1ade781bdc0b5cf03131c56328787f7861602732307b262860"
+      "sha256": "c55bc993abee9c1ade781bdc0b5cf03131c56328787f7861602732307b262860",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/spirits/spirits.webp",
+      "rawUrl": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/assets/spirits/spirits.webp"
     }
-  ]
+  ],
+  "assetCommit": "bb4953c913e0eebe8ea14db437f8ab7d72aaf803",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@bb4953c913e0eebe8ea14db437f8ab7d72aaf803/",
+  "rawBase": "https://raw.githubusercontent.com/blossnine-png/manhuang-jieyu/bb4953c913e0eebe8ea14db437f8ab7d72aaf803/"
 }
