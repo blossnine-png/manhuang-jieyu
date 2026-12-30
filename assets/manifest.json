@@ -1,105 +1,105 @@
 {
   "project": "蛮荒界域 · 万灵天鉴",
   "embeddedVersion": "1.0.7",
+  "repo": "https://github.com/blossnine-png/manhuang-jieyu",
   "imageCount": 14,
   "format": "image/webp",
-  "note": "各图从正式前端脚本内嵌 data URI 无损还原，可用于独立托管或后续外链优化。",
   "assets": [
     {
       "index": 0,
       "usage": "临荒边带 · 场景底图",
-      "path": "assets/scenes/01_临荒边带.webp",
+      "path": "assets/scenes/zone0.webp",
       "bytes": 118342,
       "sha256": "395dd4cbcaa4a4b7bbde42e91c4082d666e378b093f5b661c75ffc1b079200e8"
     },
     {
       "index": 1,
       "usage": "八荒圣境 · 场景底图",
-      "path": "assets/scenes/02_八荒圣境.webp",
+      "path": "assets/scenes/zone1.webp",
       "bytes": 134190,
       "sha256": "b36ffb5e041aa80c45d4715d446e58e305fba50c5f86fed298b962421d13e4ff"
     },
     {
       "index": 2,
       "usage": "极北寒荒 · 场景底图",
-      "path": "assets/scenes/03_极北寒荒.webp",
+      "path": "assets/scenes/zone2.webp",
       "bytes": 96646,
       "sha256": "c6e0da86f2437d5fe5407ebfd28350344b691867ecc2dde2a6fb2113f689af5e"
     },
     {
       "index": 3,
       "usage": "十患魔荒 · 场景底图",
-      "path": "assets/scenes/04_十患魔荒.webp",
+      "path": "assets/scenes/zone3.webp",
       "bytes": 119988,
       "sha256": "c03eccf4ac797e701236787348a63690d20971816fa15051cfcd3228aad99ff6"
     },
     {
       "index": 4,
       "usage": "莽林荒海 · 场景底图",
-      "path": "assets/scenes/05_莽林荒海.webp",
+      "path": "assets/scenes/zone4.webp",
       "bytes": 177700,
       "sha256": "8e7f9303f0641a6157c86a02687a8765b378f9762a5e6c041be1f265c3f4f01a"
     },
     {
       "index": 5,
       "usage": "碎星古荒 · 场景底图",
-      "path": "assets/scenes/06_碎星古荒.webp",
+      "path": "assets/scenes/zone5.webp",
       "bytes": 129272,
       "sha256": "525c2e097010b0c37a24336fcd46f3dad878c2ea08465483e41045832f59869d"
     },
     {
       "index": 6,
       "usage": "法门与取血 · 玉册底图",
-      "path": "assets/scenes/07_法门取血.webp",
+      "path": "assets/scenes/codex.webp",
       "bytes": 93860,
       "sha256": "65868cbde55ea4ed62252575247425f6a0656e8c4771fa3fa92e5eda7223d024"
     },
     {
       "index": 7,
       "usage": "另择真灵 · 异血底图",
-      "path": "assets/scenes/08_另择真灵.webp",
+      "path": "assets/scenes/other.webp",
       "bytes": 100012,
       "sha256": "675665bda12cc11ba25bf3a3af5ccf3c00d51f10289efa711d056daceb01c740"
     },
     {
       "index": 8,
       "usage": "融合神通 · 底图",
-      "path": "assets/scenes/09_融合神通.webp",
+      "path": "assets/scenes/combine.webp",
       "bytes": 94272,
       "sha256": "1e4415f094c5118e61c2087734dc16101661896aba3103fca382e3aac0e1898f"
     },
     {
       "index": 9,
       "usage": "惊蛰十二变 · 底图",
-      "path": "assets/scenes/10_惊蛰十二变.webp",
+      "path": "assets/scenes/temple.webp",
       "bytes": 231592,
       "sha256": "3f4ac2540685501ba2cfa95329f081d25100efa359e40fdfff9656aaba817d45"
     },
     {
       "index": 10,
       "usage": "变量更新 · 底图",
-      "path": "assets/scenes/11_变量更新.webp",
+      "path": "assets/scenes/sync.webp",
       "bytes": 76426,
       "sha256": "2a01d96498d77e369cf3ba4f5539192deaef186fdcbdcefa0b46f01e64ebc8a4"
     },
     {
       "index": 11,
       "usage": "天鉴设置 · 底图",
-      "path": "assets/scenes/12_天鉴设置.webp",
+      "path": "assets/scenes/config.webp",
       "bytes": 117472,
       "sha256": "5a68ff553b70c355c9cd02a72beac726697a884e5988f84ccf5496096b09657f"
     },
     {
       "index": 12,
       "usage": "蛮荒界域写实舆图主图",
-      "path": "assets/map/蛮荒界域舆图.webp",
+      "path": "assets/map/map.webp",
       "bytes": 761316,
       "sha256": "a59f35bb3262c810e1259210e2e210ce34f285deccb7656df3eb7fa578fc1344"
     },
     {
       "index": 13,
       "usage": "十二真灵图集（原版头像精灵图）",
-      "path": "assets/spirits/十二真灵图集.webp",
+      "path": "assets/spirits/spirits.webp",
       "bytes": 627796,
       "sha256": "c55bc993abee9c1ade781bdc0b5cf03131c56328787f7861602732307b262860"
     }
