@@ -1,1 +1,1 @@
-import 'https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@main/manhuang-jieyu.js'
+import 'https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@1.1.0/manhuang-jieyu.js'
