@@ -2,9 +2,25 @@
 
 《道渊》v5.7.1 蛮荒界域专属前端脚本与写实图片托管仓库。
 
+
+## 远程 import 短链（自动更新）
+
+在酒馆助手中新建脚本，内容只填下面一行并启用（须先关闭旧的同名或本地版脚本，避免重复运行）：
+
+```js
+import 'https://cdn.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@main/manhuang-jieyu.js'
+```
+
+- 入口文件：`manhuang-jieyu.js`，由图片托管版主脚本同步提取（内嵌版本 `1.1.0`），加载后与导入正式 JSON 脚本等效。
+- 备用 CDN：`import 'https://testingcf.jsdelivr.net/gh/blossnine-png/manhuang-jieyu@main/manhuang-jieyu.js'`
+- 该入口加载的是图片托管版：14 张图片仍经 jsDelivr 固定提交 `bb4953c9` 加载，异常时自动回退 GitHub Raw；首次加载与后续更新均需联网。
+- 请勿使用 `raw.githubusercontent.com` 地址做 `import`：其返回的 `text/plain` MIME 会被浏览器模块加载拦截。
+
+仓库内 `import.txt` 即上述一行短链原文，可直接复制。
+
 ## 脚本文件
 
-- **`酒馆助手脚本-蛮荒界域-万灵天鉴.json`**（推荐日常使用）：图片托管版，体积轻巧（约 120 KB），自动经 jsDelivr CDN 加载图片并在异常时回退 GitHub Raw；界面标题保持「蛮荒界域 · 万灵天鉴」，内嵌版本 `1.0.7`。
+- **`酒馆助手脚本-蛮荒界域-万灵天鉴.json`**（推荐日常使用）：图片托管版，体积轻巧（约 120 KB），自动经 jsDelivr CDN 加载图片并在异常时回退 GitHub Raw；界面标题保持「蛮荒界域 · 万灵天鉴」，内嵌版本 `1.1.0`。
 - **`酒馆助手脚本-蛮荒界域-万灵天鉴-本地离线版.json`**：完整离线版，全部 14 张 WebP 图片均以 base64 内嵌，无网络环境亦可直接运行。
 - **`蛮荒界域-万灵天鉴-本地预览.html`**：独立浏览器预览页（同步图片托管版脚本）。
 
